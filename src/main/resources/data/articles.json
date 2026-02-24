@@ -1,0 +1,652 @@
+[
+  {
+    "title": "Global Tech Conference Announces Revolutionary AI Breakthrough",
+    "description": "Leading technology experts gathered at the annual Global Tech Conference to unveil a groundbreaking artificial intelligence advancement that could reshape the industry.",
+    "content": "Artificial intelligence researchers presented findings that suggest a new generation of AI models could process information 10 times faster than current systems. The discovery was made through a collaborative effort between major technology companies and academic institutions worldwide.",
+    "url": "https://example.com/news/1",
+    "image": "https://images.unsplash.com/photo-1677442d019d98871e40a6cb0120641b02a48cf183?w=800",
+    "publishedAt": "2025-01-15T10:30:00Z",
+    "source": {
+      "name": "Tech Daily",
+      "url": "https://techdaily.example.com"
+    },
+    "category": "technology"
+  },
+  {
+    "title": "Stock Markets Rally on Strong Economic Data",
+    "description": "Financial markets experienced significant gains following the release of better-than-expected economic indicators across multiple sectors.",
+    "content": "The stock market closed up 2.3% today as investors responded positively to strong employment figures and corporate earnings reports. Analysts suggest the positive momentum could continue through the quarter.",
+    "url": "https://example.com/news/2",
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f70504863?w=800",
+    "publishedAt": "2025-01-15T09:45:00Z",
+    "source": {
+      "name": "Financial News Today",
+      "url": "https://financialnewstoday.example.com"
+    },
+    "category": "business"
+  },
+  {
+    "title": "Major Film Festival Celebrates Diverse Cinema",
+    "description": "This year's international film festival showcased an unprecedented number of films from emerging filmmakers around the globe.",
+    "content": "The 48th annual film festival concluded with standing ovations for multiple award-winning entries. Festival organizers praised the quality and diversity of submissions received from 87 countries.",
+    "url": "https://example.com/news/3",
+    "image": "https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?w=800",
+    "publishedAt": "2025-01-14T18:20:00Z",
+    "source": {
+      "name": "Entertainment Weekly",
+      "url": "https://entertainmentweekly.example.com"
+    },
+    "category": "entertainment"
+  },
+  {
+    "title": "Olympic Committee Announces 2028 Paris Games Preparations",
+    "description": "Organization officials confirmed that all major venue construction projects are on schedule for the upcoming international sporting event.",
+    "content": "With two years until the next Olympic Games, construction crews continue work on three new venues and the renovation of five existing facilities. Security planning and transportation infrastructure have also advanced significantly.",
+    "url": "https://example.com/news/4",
+    "image": "https://images.unsplash.com/photo-1496443687671-18dfb4ae4d3d?w=800",
+    "publishedAt": "2025-01-14T14:00:00Z",
+    "source": {
+      "name": "Sports Central",
+      "url": "https://sportscentral.example.com"
+    },
+    "category": "sports"
+  },
+  {
+    "title": "Medical Researchers Develop New Cancer Treatment",
+    "description": "Scientists announced the completion of Phase 2 trials for an innovative immunotherapy treatment showing remarkable results.",
+    "content": "Clinical trials involving 1,200 patients demonstrated a 73% response rate with minimal side effects. The treatment uses the patient's own immune cells to target cancer cells, representing a major advancement in personalized medicine.",
+    "url": "https://example.com/news/5",
+    "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800",
+    "publishedAt": "2025-01-14T11:30:00Z",
+    "source": {
+      "name": "Health Science Today",
+      "url": "https://healthsciencetoday.example.com"
+    },
+    "category": "health"
+  },
+  {
+    "title": "Astrophysicists Detect New Exoplanet in Habitable Zone",
+    "description": "Scientists have confirmed the discovery of an Earth-sized planet orbiting a nearby star in the habitable zone.",
+    "content": "Using advanced telescopes and spectroscopy analysis, researchers identified the exoplanet 45 light-years away. The planet's position relative to its star suggests the possibility of liquid water on its surface, making it a prime candidate for future study.",
+    "url": "https://example.com/news/6",
+    "image": "https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?w=800",
+    "publishedAt": "2025-01-13T16:45:00Z",
+    "source": {
+      "name": "Science & Nature",
+      "url": "https://scienceanture.example.com"
+    },
+    "category": "science"
+  },
+  {
+    "title": "International Summit Addresses Climate Change Initiatives",
+    "description": "World leaders gathered to discuss new targets and strategies for reducing carbon emissions by 2030.",
+    "content": "The summit resulted in commitments from 150 countries to invest in renewable energy infrastructure. Experts say these agreements could reduce global emissions by 35% over the next decade if fully implemented.",
+    "url": "https://example.com/news/7",
+    "image": "https://images.unsplash.com/photo-1505228395891-9a51e7e86e81?w=800",
+    "publishedAt": "2025-01-13T13:15:00Z",
+    "source": {
+      "name": "World News Network",
+      "url": "https://worldnewsnetwork.example.com"
+    },
+    "category": "world"
+  },
+  {
+    "title": "Tech Giant Launches New Smartphone Model",
+    "description": "The company introduced an innovative smartphone featuring a cutting-edge processor and improved battery technology.",
+    "content": "The new flagship model includes a 120Hz display, advanced camera system with better low-light performance, and a battery that lasts 2 days on a single charge. Pre-orders begin next week.",
+    "url": "https://example.com/news/8",
+    "image": "https://images.unsplash.com/photo-1511707267537-b85faf00021e?w=800",
+    "publishedAt": "2025-01-13T10:00:00Z",
+    "source": {
+      "name": "Tech Daily",
+      "url": "https://techdaily.example.com"
+    },
+    "category": "technology"
+  },
+  {
+    "title": "E-Commerce Company Reports Record Holiday Sales",
+    "description": "The retailer announced a 45% increase in sales compared to the previous year during the holiday shopping season.",
+    "content": "Strong consumer spending and successful marketing campaigns contributed to the company's best quarter ever. The company plans to expand warehouse facilities and hire additional staff to handle increased demand.",
+    "url": "https://example.com/news/9",
+    "image": "https://images.unsplash.com/photo-1556740738-b6a63e27c4df?w=800",
+    "publishedAt": "2025-01-12T15:30:00Z",
+    "source": {
+      "name": "Business Asia Pacific",
+      "url": "https://businessasiapacific.example.com"
+    },
+    "category": "business"
+  },
+  {
+    "title": "Music Festival Announces 2025 Lineup",
+    "description": "Organizers revealed the complete artist lineup for the upcoming summer music festival featuring headliners from across the globe.",
+    "content": "The festival will feature 120 artists performing over three days. Tickets go on sale next month. Early indicators suggest this year's event could be the largest in the festival's 20-year history.",
+    "url": "https://example.com/news/10",
+    "image": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800",
+    "publishedAt": "2025-01-12T12:45:00Z",
+    "source": {
+      "name": "Entertainment Weekly",
+      "url": "https://entertainmentweekly.example.com"
+    },
+    "category": "entertainment"
+  },
+  {
+    "title": "New Train Service Revolutionizes Regional Transportation",
+    "description": "A newly opened high-speed rail connection is expected to reduce travel time between major cities by 40%.",
+    "content": "The 350-kilometer rail line connects three major metropolitan areas. Service will operate at speeds of up to 320 km/h, providing environmental benefits through reduced vehicle emissions.",
+    "url": "https://example.com/news/11",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+    "publishedAt": "2025-01-12T09:00:00Z",
+    "source": {
+      "name": "World News Network",
+      "url": "https://worldnewsnetwork.example.com"
+    },
+    "category": "world"
+  },
+  {
+    "title": "Sports Team Signs Star Player in Record Transfer",
+    "description": "The football club announced the acquisition of an international star player for a record-breaking transfer fee.",
+    "content": "The 28-year-old player signed a five-year contract worth 500 million euros. He is expected to significantly strengthen the team's championship prospects for the upcoming season.",
+    "url": "https://example.com/news/12",
+    "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800",
+    "publishedAt": "2025-01-11T18:30:00Z",
+    "source": {
+      "name": "Sports Central",
+      "url": "https://sportscentral.example.com"
+    },
+    "category": "sports"
+  },
+  {
+    "title": "Cloud Computing Market Growth Exceeds Expectations",
+    "description": "Industry analysts report that cloud services adoption has grown 35% faster than previously forecasted.",
+    "content": "Enterprise adoption of cloud solutions continues to accelerate as companies recognize cost savings and operational efficiency benefits. Major cloud providers reported record revenue growth in their latest quarterly earnings.",
+    "url": "https://example.com/news/13",
+    "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800",
+    "publishedAt": "2025-01-11T14:20:00Z",
+    "source": {
+      "name": "Tech Daily",
+      "url": "https://techdaily.example.com"
+    },
+    "category": "technology"
+  },
+  {
+    "title": "Pharmaceutical Company Receives FDA Approval",
+    "description": "Regulatory approval was granted for a new treatment medication following successful clinical trials.",
+    "content": "The FDA approved the new drug for treating a chronic condition affecting millions of patients worldwide. The medication showed significant improvement in patient outcomes with fewer side effects compared to existing treatments.",
+    "url": "https://example.com/news/14",
+    "image": "https://images.unsplash.com/photo-1587854692152-cbe660dbde0e?w=800",
+    "publishedAt": "2025-01-11T11:00:00Z",
+    "source": {
+      "name": "Health Science Today",
+      "url": "https://healthsciencetoday.example.com"
+    },
+    "category": "health"
+  },
+  {
+    "title": "Space Agency Confirms Plans for Moon Base Construction",
+    "description": "Officials announced a timeline for establishing a permanent research facility on the lunar surface.",
+    "content": "The ambitious project plans to have the first pressurized habitat operational within five years. International collaboration with multiple space agencies will contribute technology and expertise to the project.",
+    "url": "https://example.com/news/15",
+    "image": "https://images.unsplash.com/photo-1446776877081-d282a0f896e2?w=800",
+    "publishedAt": "2025-01-10T16:00:00Z",
+    "source": {
+      "name": "Science & Nature",
+      "url": "https://scienceandnature.example.com"
+    },
+    "category": "science"
+  },
+  {
+    "title": "Historic Peace Agreement Signed Between Nations",
+    "description": "Two countries signed a comprehensive peace agreement ending decades of regional conflict.",
+    "content": "The agreement provides for ceasefire, establishment of demilitarized zones, and international peacekeeping forces. UN officials hailed the development as a major breakthrough for regional stability.",
+    "url": "https://example.com/news/16",
+    "image": "https://images.unsplash.com/photo-1552058544-f53b5bdd0e3f?w=800",
+    "publishedAt": "2025-01-10T12:45:00Z",
+    "source": {
+      "name": "World News Network",
+      "url": "https://worldnewsnetwork.example.com"
+    },
+    "category": "world"
+  },
+  {
+    "title": "Renewable Energy Project Creates Thousands of Jobs",
+    "description": "A massive solar and wind energy initiative is expected to generate employment for 15,000 workers.",
+    "content": "The project will span multiple regions and create jobs in construction, installation, and maintenance. Economic analysts project the initiative will contribute 8 billion dollars to the regional economy over ten years.",
+    "url": "https://example.com/news/17",
+    "image": "https://images.unsplash.com/photo-1509391366360-2e938aa1df42?w=800",
+    "publishedAt": "2025-01-10T09:30:00Z",
+    "source": {
+      "name": "Business Asia Pacific",
+      "url": "https://businessasiapacific.example.com"
+    },
+    "category": "business"
+  },
+  {
+    "title": "Championship Team Wins Historic Victory",
+    "description": "The underdog team defeated the defending champions in an exciting match that went into overtime.",
+    "content": "In a thrilling display of skill and determination, the team claimed their first championship title in franchise history. Fans celebrated throughout the night as the team returned home with the trophy.",
+    "url": "https://example.com/news/18",
+    "image": "https://images.unsplash.com/photo-1495632066206-acf7dcda8c1d?w=800",
+    "publishedAt": "2025-01-09T22:15:00Z",
+    "source": {
+      "name": "Sports Central",
+      "url": "https://sportscentral.example.com"
+    },
+    "category": "sports"
+  },
+  {
+    "title": "Movie Studio Greenlight Revolutionary Virtual Reality Film",
+    "description": "A major film studio announced production of the first feature-length immersive VR cinema experience.",
+    "content": "The innovative project will combine traditional filmmaking with cutting-edge virtual reality technology. Production is expected to begin next year with release anticipated in 2026.",
+    "url": "https://example.com/news/19",
+    "image": "https://images.unsplash.com/photo-1517604931442-7e0c6e4118b8?w=800",
+    "publishedAt": "2025-01-09T15:45:00Z",
+    "source": {
+      "name": "Entertainment Weekly",
+      "url": "https://entertainmentweekly.example.com"
+    },
+    "category": "entertainment"
+  },
+  {
+    "title": "Electric Vehicle Manufacturer Doubles Production Capacity",
+    "description": "The company announced expansion plans to increase manufacturing output by 100% within two years.",
+    "content": "New factories will be built in three countries to meet growing demand for electric vehicles. The expansion reflects confidence in the company's growth trajectory and will create 20,000 new jobs.",
+    "url": "https://example.com/news/20",
+    "image": "https://images.unsplash.com/photo-1580274455191-1c62238fa333?w=800",
+    "publishedAt": "2025-01-09T11:20:00Z",
+    "source": {
+      "name": "Tech Daily",
+      "url": "https://techdaily.example.com"
+    },
+    "category": "technology"
+  },
+  {
+    "title": "University Discovers Revolutionary Material for Electronics",
+    "description": "Researchers developed a new semiconductor material that could transform the technology industry.",
+    "content": "The material demonstrates superior conductivity and efficiency compared to current silicon-based semiconductors. Patent applications have been filed and technology licensing discussions are underway with major corporations.",
+    "url": "https://example.com/news/21",
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f70504863?w=800",
+    "publishedAt": "2025-01-08T16:50:00Z",
+    "source": {
+      "name": "Science & Nature",
+      "url": "https://scienceandnature.example.com"
+    },
+    "category": "science"
+  },
+  {
+    "title": "Global Tourism Industry Reaches Record Levels",
+    "description": "International travel numbers exceeded pre-pandemic peaks with 1.5 billion tourists traveling last year.",
+    "content": "Tourism boards report unprecedented demand with emerging destinations seeing remarkable growth. The industry's recovery has exceeded all expectations and created significant employment opportunities worldwide.",
+    "url": "https://example.com/news/22",
+    "image": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800",
+    "publishedAt": "2025-01-08T13:10:00Z",
+    "source": {
+      "name": "World News Network",
+      "url": "https://worldnewsnetwork.example.com"
+    },
+    "category": "world"
+  },
+  {
+    "title": "Fitness Company Launches AI-Powered Personal Training",
+    "description": "A wellness company introduced an artificial intelligence system that provides personalized fitness guidance.",
+    "content": "The AI system analyzes user data to create customized workout plans and nutrition recommendations. Early beta testing shows 60% improvement in user engagement and fitness outcomes.",
+    "url": "https://example.com/news/23",
+    "image": "https://images.unsplash.com/photo-1517836357463-d25ddf470146?w=800",
+    "publishedAt": "2025-01-08T10:35:00Z",
+    "source": {
+      "name": "Health Science Today",
+      "url": "https://healthsciencetoday.example.com"
+    },
+    "category": "health"
+  },
+  {
+    "title": "Investment Fund Reports Strong Returns",
+    "description": "A major investment firm announced dividend distributions exceeding earlier projections.",
+    "content": "Strong performance across technology and renewable energy sectors drove the exceptional returns. Fund managers attribute success to strategic positioning in growth industries.",
+    "url": "https://example.com/news/24",
+    "image": "https://images.unsplash.com/photo-1579621970635-21491265ae0f?w=800",
+    "publishedAt": "2025-01-07T17:40:00Z",
+    "source": {
+      "name": "Financial News Today",
+      "url": "https://financialnewstoday.example.com"
+    },
+    "category": "business"
+  },
+  {
+    "title": "Streaming Service Announces Premium Content Deals",
+    "description": "A major streaming platform secured exclusive rights to broadcast popular sporting events and original series.",
+    "content": "The content deals position the platform as a premier destination for entertainment. Subscription growth is expected to accelerate following these announcements.",
+    "url": "https://example.com/news/25",
+    "image": "https://images.unsplash.com/photo-1522869635100-ce307e883541?w=800",
+    "publishedAt": "2025-01-07T14:25:00Z",
+    "source": {
+      "name": "Entertainment Weekly",
+      "url": "https://entertainmentweekly.example.com"
+    },
+    "category": "entertainment"
+  },
+  {
+    "title": "Cybersecurity Firm Discovers Major Vulnerability",
+    "description": "Security researchers identified a critical flaw affecting millions of connected devices worldwide.",
+    "content": "The vulnerability could allow unauthorized access to sensitive personal data. Software manufacturers have been notified and are releasing security patches. Users are urged to update their systems immediately.",
+    "url": "https://example.com/news/26",
+    "image": "https://images.unsplash.com/photo-1550751827-4bd9c1df90d0?w=800",
+    "publishedAt": "2025-01-07T11:15:00Z",
+    "source": {
+      "name": "Tech Daily",
+      "url": "https://techdaily.example.com"
+    },
+    "category": "technology"
+  },
+  {
+    "title": "Agricultural Innovation Increases Crop Yields",
+    "description": "New farming techniques and technologies help farmers produce significantly more food with fewer resources.",
+    "content": "The combination of precision agriculture and sustainable practices is increasing yields by 40% while reducing water usage. The innovation is being rapidly adopted in developing nations to address food security challenges.",
+    "url": "https://example.com/news/27",
+    "image": "https://images.unsplash.com/photo-1500531856583-6be590f8ee3f?w=800",
+    "publishedAt": "2025-01-06T16:00:00Z",
+    "source": {
+      "name": "Science & Nature",
+      "url": "https://scienceandnature.example.com"
+    },
+    "category": "science"
+  },
+  {
+    "title": "Marathon Champion Sets New World Record",
+    "description": "An elite athlete broke the long-standing world record for marathon performance.",
+    "content": "The athlete completed the race in 2 hours 1 minute 15 seconds, surpassing the previous record by 34 seconds. The achievement is considered one of the greatest performances in track and field history.",
+    "url": "https://example.com/news/28",
+    "image": "https://images.unsplash.com/photo-1552960562-daf630e7b08d?w=800",
+    "publishedAt": "2025-01-06T12:50:00Z",
+    "source": {
+      "name": "Sports Central",
+      "url": "https://sportscentral.example.com"
+    },
+    "category": "sports"
+  },
+  {
+    "title": "Cultural Heritage Site Restored to Historic Grandeur",
+    "description": "After years of restoration work, an iconic landmark has been returned to its original magnificence.",
+    "content": "The multi-year restoration project cost 200 million dollars and involved teams of international experts. The site is now open to visitors and is expected to become a major tourist attraction.",
+    "url": "https://example.com/news/29",
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800",
+    "publishedAt": "2025-01-05T15:30:00Z",
+    "source": {
+      "name": "World News Network",
+      "url": "https://worldnewsnetwork.example.com"
+    },
+    "category": "world"
+  },
+  {
+    "title": "Restaurant Chain Expands Global Operations",
+    "description": "A popular dining brand announced plans to open 500 new locations across emerging markets.",
+    "content": "The aggressive expansion strategy will introduce the brand's concept to new regions. Local partnerships and franchise agreements will facilitate rapid growth while maintaining quality standards.",
+    "url": "https://example.com/news/30",
+    "image": "https://images.unsplash.com/photo-1495521821757-a1efb6cb08d3?w=800",
+    "publishedAt": "2025-01-05T12:10:00Z",
+    "source": {
+      "name": "Business Asia Pacific",
+      "url": "https://businessasiapacific.example.com"
+    },
+    "category": "business"
+  },
+  {
+    "title": "Gaming Studio Announces Next Generation Console",
+    "description": "A major gaming company revealed specifications for its much-anticipated next-generation gaming console.",
+    "content": "The new console features revolutionary hardware capabilities including advanced graphics processing and storage speeds. Launch is scheduled for next fall with an extensive library of games planned.",
+    "url": "https://example.com/news/31",
+    "image": "https://images.unsplash.com/photo-1535504066754-ab7794f90f5d?w=800",
+    "publishedAt": "2025-01-05T09:45:00Z",
+    "source": {
+      "name": "Tech Daily",
+      "url": "https://techdaily.example.com"
+    },
+    "category": "technology"
+  },
+  {
+    "title": "Environmental Organization Reports Positive Biodiversity Trends",
+    "description": "Conservation efforts have resulted in population recovery for several endangered species.",
+    "content": "The organization's 20-year study shows encouraging results with birth rates exceeding expectations in three key species. Habitat restoration and protection initiatives are credited with the positive outcomes.",
+    "url": "https://example.com/news/32",
+    "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800",
+    "publishedAt": "2025-01-04T14:20:00Z",
+    "source": {
+      "name": "Science & Nature",
+      "url": "https://scienceandnature.example.com"
+    },
+    "category": "science"
+  },
+  {
+    "title": "Celebrity Announces New Fashion Collection",
+    "description": "A renowned fashion icon launched a sustainable clothing line featuring eco-friendly materials and ethical manufacturing.",
+    "content": "The collection showcases innovative designs while emphasizing environmental responsibility. Pre-launch interest has been overwhelming with industry experts predicting strong commercial success.",
+    "url": "https://example.com/news/33",
+    "image": "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=800",
+    "publishedAt": "2025-01-04T11:00:00Z",
+    "source": {
+      "name": "Entertainment Weekly",
+      "url": "https://entertainmentweekly.example.com"
+    },
+    "category": "entertainment"
+  },
+  {
+    "title": "Healthcare System Implements Breakthrough Diagnostic Technology",
+    "description": "Hospitals have adopted artificial intelligence technology that diagnoses diseases with 98% accuracy.",
+    "content": "The AI system analyzes medical imaging and patient data to identify diseases earlier than traditional methods. Initial results show improved patient outcomes and reduced treatment costs.",
+    "url": "https://example.com/news/34",
+    "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800",
+    "publishedAt": "2025-01-03T16:35:00Z",
+    "source": {
+      "name": "Health Science Today",
+      "url": "https://healthsciencetoday.example.com"
+    },
+    "category": "health"
+  },
+  {
+    "title": "International Trade Agreement Aims to Boost Economy",
+    "description": "Multiple nations signed a comprehensive trade agreement expected to increase commerce by 25% annually.",
+    "content": "The agreement eliminates tariffs on 5,000 product categories and facilitates cross-border investment. Economists project significant economic benefits for all participating nations.",
+    "url": "https://example.com/news/35",
+    "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800",
+    "publishedAt": "2025-01-03T13:15:00Z",
+    "source": {
+      "name": "World News Network",
+      "url": "https://worldnewsnetwork.example.com"
+    },
+    "category": "world"
+  },
+  {
+    "title": "Tennis Player Claims Grand Slam Title",
+    "description": "A rising tennis star won her first Grand Slam tournament in impressive fashion.",
+    "content": "The player defeated the world's top-ranked competitor in straight sets during the championship match. At age 21, she is the youngest champion in 15 years.",
+    "url": "https://example.com/news/36",
+    "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800",
+    "publishedAt": "2025-01-02T19:50:00Z",
+    "source": {
+      "name": "Sports Central",
+      "url": "https://sportscentral.example.com"
+    },
+    "category": "sports"
+  },
+  {
+    "title": "Insurance Company Launches Innovative Coverage Product",
+    "description": "An insurance provider introduced a technology-enabled policy with real-time claims processing.",
+    "content": "The new product uses mobile apps and AI to streamline the insurance experience. Customers can file claims and receive approvals in hours rather than days.",
+    "url": "https://example.com/news/37",
+    "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800",
+    "publishedAt": "2025-01-02T10:25:00Z",
+    "source": {
+      "name": "Financial News Today",
+      "url": "https://financialnewstoday.example.com"
+    },
+    "category": "business"
+  },
+  {
+    "title": "Artist Exhibition Breaks Gallery Attendance Records",
+    "description": "A contemporary art exhibition attracted record numbers of visitors from around the world.",
+    "content": "The exhibition showcases 200 works spanning three decades of the artist's career. Ticket sales and merchandise purchases have exceeded all previous records for the gallery.",
+    "url": "https://example.com/news/38",
+    "image": "https://images.unsplash.com/photo-1579783902614-e3fb5141b0cb?w=800",
+    "publishedAt": "2025-01-01T17:40:00Z",
+    "source": {
+      "name": "Entertainment Weekly",
+      "url": "https://entertainmentweekly.example.com"
+    },
+    "category": "entertainment"
+  },
+  {
+    "title": "Quantum Computing Breakthrough Achieved",
+    "description": "Scientists demonstrated quantum computing capabilities surpassing classical computer performance.",
+    "content": "The quantum computer solved complex optimization problems in minutes that would take classical computers years to complete. The breakthrough opens possibilities for revolutionizing drug discovery and financial modeling.",
+    "url": "https://example.com/news/39",
+    "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=800",
+    "publishedAt": "2025-01-01T14:00:00Z",
+    "source": {
+      "name": "Tech Daily",
+      "url": "https://techdaily.example.com"
+    },
+    "category": "technology"
+  },
+  {
+    "title": "Ocean Cleanup Initiative Shows Measurable Results",
+    "description": "A nonprofit organization successfully removed 1,000 tons of plastic from oceansglobally.",
+    "content": "The initiative employs autonomous vessels and innovative collection technologies to extract marine debris. Progress exceeds initial targets with plans to expand operations to additional regions.",
+    "url": "https://example.com/news/40",
+    "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800",
+    "publishedAt": "2024-12-31T11:30:00Z",
+    "source": {
+      "name": "Science & Nature",
+      "url": "https://scienceandnature.example.com"
+    },
+    "category": "science"
+  },
+  {
+    "title": "Boxing Champion Retains Title in Thrilling Bout",
+    "description": "The heavyweight boxing champion defended his title after an intense 12-round championship match.",
+    "content": "The champion demonstrated superior skill and conditioning to overcome a formidable challenger. Victory extends his championship reign to four consecutive years.",
+    "url": "https://example.com/news/41",
+    "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800",
+    "publishedAt": "2024-12-30T21:00:00Z",
+    "source": {
+      "name": "Sports Central",
+      "url": "https://sportscentral.example.com"
+    },
+    "category": "sports"
+  },
+  {
+    "title": "Aerospace Company Successfully Tests Hypersonic Aircraft",
+    "description": "An aviation manufacturer conducted successful test flights of a hypersonic aircraft prototype.",
+    "content": "The aircraft achieved sustained flight at speeds exceeding 5 times the speed of sound. The technology could reduce intercontinental flight times to just a few hours.",
+    "url": "https://example.com/news/42",
+    "image": "https://images.unsplash.com/photo-1446776877081-d282a0f896e2?w=800",
+    "publishedAt": "2024-12-30T15:45:00Z",
+    "source": {
+      "name": "Tech Daily",
+      "url": "https://techdaily.example.com"
+    },
+    "category": "technology"
+  },
+  {
+    "title": "Educational Platform Reaches 100 Million Users",
+    "description": "An online learning platform celebrated reaching 100 million registered users globally.",
+    "content": "The platform offers courses in thousands of subjects taught by expert instructors. Recent expansion into emerging markets contributed significantly to user growth.",
+    "url": "https://example.com/news/43",
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f70504863?w=800",
+    "publishedAt": "2024-12-29T12:15:00Z",
+    "source": {
+      "name": "Business Asia Pacific",
+      "url": "https://businessasiapacific.example.com"
+    },
+    "category": "business"
+  },
+  {
+    "title": "Tropical Rainforest Reforestation Project Succeeds",
+    "description": "An environmental initiative successfully planted 50 million trees in tropical rainforest regions.",
+    "content": "The reforestation effort aims to restore biodiversity and combat climate change. Progress exceeds targets with plans to plant an additional 100 million trees over the next three years.",
+    "url": "https://example.com/news/44",
+    "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800",
+    "publishedAt": "2024-12-29T09:00:00Z",
+    "source": {
+      "name": "Science & Nature",
+      "url": "https://scienceandnature.example.com"
+    },
+    "category": "science"
+  },
+  {
+    "title": "Award Show Celebrates Diverse Entertainment Achievements",
+    "description": "The prestigious awards ceremony honored outstanding achievements across film, television, and music.",
+    "content": "Historic records were set with diverse representation among nominees and winners. The event celebrated artists from 45 different countries.",
+    "url": "https://example.com/news/45",
+    "image": "https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?w=800",
+    "publishedAt": "2024-12-28T22:30:00Z",
+    "source": {
+      "name": "Entertainment Weekly",
+      "url": "https://entertainmentweekly.example.com"
+    },
+    "category": "entertainment"
+  },
+  {
+    "title": "Pandemic Response System Recognized for Innovation",
+    "description": "A global health organization recognized a new disease surveillance system as a game-changer.",
+    "content": "The system provides real-time monitoring of disease outbreaks worldwide using AI analysis of health data. Early detection capabilities could prevent future pandemics.",
+    "url": "https://example.com/news/46",
+    "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800",
+    "publishedAt": "2024-12-28T13:20:00Z",
+    "source": {
+      "name": "Health Science Today",
+      "url": "https://healthsciencetoday.example.com"
+    },
+    "category": "health"
+  },
+  {
+    "title": "Tech Company Establishes Research Facility in Developing Nation",
+    "description": "A major technology firm opened a research and development center in an emerging market.",
+    "content": "The facility will employ 1,500 engineers and focus on developing technologies for local markets. The investment is expected to stimulate economic growth and technology innovation in the region.",
+    "url": "https://example.com/news/47",
+    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800",
+    "publishedAt": "2024-12-27T16:50:00Z",
+    "source": {
+      "name": "Tech Daily",
+      "url": "https://techdaily.example.com"
+    },
+    "category": "technology"
+  },
+  {
+    "title": "Bank Announces Record Profits and Shareholder Dividends",
+    "description": "A major financial institution reported record annual profits and announced increased dividend payouts.",
+    "content": "Strong revenue growth from digital banking services and investment operations drove the impressive results. The bank plans to expand its digital platform and open additional branches.",
+    "url": "https://example.com/news/48",
+    "image": "https://images.unsplash.com/photo-1560707303-4e980ce876ad?w=800",
+    "publishedAt": "2024-12-27T11:10:00Z",
+    "source": {
+      "name": "Financial News Today",
+      "url": "https://financialnewstoday.example.com"
+    },
+    "category": "business"
+  },
+  {
+    "title": "International Space Station Celebrates 25 Years of Operation",
+    "description": "The orbiting laboratory marked a quarter-century of continuous human presence in space.",
+    "content": "The ISS has hosted 270 astronauts and conducted thousands of scientific experiments. Ongoing missions continue to advance understanding of physics, biology, and materials science.",
+    "url": "https://example.com/news/49",
+    "image": "https://images.unsplash.com/photo-1446776877081-d282a0f896e2?w=800",
+    "publishedAt": "2024-12-26T10:00:00Z",
+    "source": {
+      "name": "Science & Nature",
+      "url": "https://scienceandnature.example.com"
+    },
+    "category": "science"
+  },
+  {
+    "title": "Fashion Designer Wins International Recognition",
+    "description": "A talented designer received the prestigious fashion industry award for innovative design.",
+    "content": "The designer's collection showcased unique creativity and sustainability commitment. The award recognizes excellence in innovation, craftsmanship, and cultural impact.",
+    "url": "https://example.com/news/50",
+    "image": "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=800",
+    "publishedAt": "2024-12-25T14:30:00Z",
+    "source": {
+      "name": "Entertainment Weekly",
+      "url": "https://entertainmentweekly.example.com"
+    },
+    "category": "entertainment"
+  }
+]
